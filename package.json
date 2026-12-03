@@ -58,7 +58,7 @@
     "@alcalzone/release-script-plugin-license": "^5.2.2",
     "@blockly/zoom-to-fit": "^13.4.0",
     "@iobroker/socket-client": "^5.6.1",
-    "@iobroker/testing": "^6.3.2",
+    "@iobroker/testing": "^6.3.4",
     "@iobroker/web-components": "^0.7.0",
     "@iobroker/webcomponent-selectid-dialog": "^2.0.2",
     "@node-projects/base-custom-webcomponent": "0.47.0",
