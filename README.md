@@ -164,6 +164,9 @@ but you can change this via query parameter:
 runtime.html?screenName=screen2
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 <!--
 	Placeholder for next versions:
 	### __WORK IN PROGRESS__
